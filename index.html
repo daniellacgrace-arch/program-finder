@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Program Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Program Finder</h1>
+      <p class="tagline">
+        Search post‑secondary programs by school, location or keyword and compare
+        details like duration, tuition and admission requirements.
+      </p>
+    </header>
+
+    <section class="controls">
+      <div class="control-group">
+        <label for="search">Keyword</label>
+        <input
+          type="text"
+          id="search"
+          placeholder="Search by program, school or city..."
+        />
+      </div>
+      <div class="control-group">
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="">All Countries</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="province">Province/State</label>
+        <select id="province">
+          <option value="">All Provinces</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="level">Level</label>
+        <select id="level">
+          <option value="">All Levels</option>
+          <option value="Undergraduate">Undergraduate</option>
+          <option value="Graduate">Graduate</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="tuitionRange">Max Tuition (CAD)</label>
+        <input
+          type="range"
+          id="tuitionRange"
+          min="0"
+          max="100000"
+          step="1000"
+        />
+        <span id="tuitionValue"></span>
+      </div>
+    </section>
+
+    <main id="results" class="results"></main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Program Finder | Sample data only. Add
+        more programs in <code>data.js</code>.
+      </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
